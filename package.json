@@ -48,7 +48,7 @@
     "test:coverage": "c8 node --test javascript/tests/unit/*.test.js javascript/tests/integration/*.test.js"
   },
   "dependencies": {
-    "@ncar/musica": "github:NCAR/musica#c33e5681d7020bcbc0d13d3d98ff0ceef9742ff7"
+    "@ncar/musica": "github:NCAR/musica#2a079d2ad9a5308a308314a417092e14eb1dad0c"
   },
   "devDependencies": {
     "c8": "^10.1.3",
