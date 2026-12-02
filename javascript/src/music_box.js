@@ -260,7 +260,9 @@ export class MusicBox {
    */
   toJson() {
     const mechanism = this._mechanismJSON();
-    mechanism.version = '1.0.0';
+    if (!mechanism.version || String(mechanism.version).startsWith('0.')) {
+      mechanism.version = '1.0.0';
+    }
 
     // Lambda reactions are JS-only; Python can't load them. Keep them in the
     // export (they still work if reloaded in JS) but warn that it's not portable.
