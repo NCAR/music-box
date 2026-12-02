@@ -1,6 +1,26 @@
 Changelog
 =========
 
+Version 3.5.0
+-------------
+
+- The JavaScript implementation uses a newer MUSICA, which supports the
+  ``TERNARY_CHEMICAL_ACTIVATION_JPL19`` reaction type and configuration version ``1.4``.
+  (`#550 <https://github.com/NCAR/music-box/pull/550>`_)
+- ``MusicBox.toJson()`` in JavaScript now keeps the ``v1`` version of the mechanism. Before, it
+  always wrote ``1.0.0``, so a mechanism that needs version ``1.4`` did not load again.
+  (`#551 <https://github.com/NCAR/music-box/pull/551>`_)
+- The Python implementation accepts ``sec`` as a time unit, as the JavaScript implementation
+  does. The documentation lists the accepted time units.
+  (`#542 <https://github.com/NCAR/music-box/pull/542>`_)
+- The documentation has a new photolysis page.
+  (`#549 <https://github.com/NCAR/music-box/pull/549>`_)
+- The import of WRF-Chem output uses one naming scheme for the photolysis rates. A copy error
+  in ``examples/carbon_bond_5/my_config.json`` is corrected.
+  (`#544 <https://github.com/NCAR/music-box/pull/544>`_)
+- The Python README explains how ``modelToMusicBox`` handles the altitude.
+  (`#540 <https://github.com/NCAR/music-box/pull/540>`_)
+
 Version 3.0.0
 -------------
 
