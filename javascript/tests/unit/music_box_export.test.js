@@ -149,6 +149,15 @@ describe('MusicBox export round trip', () => {
   });
 });
 
+describe('MusicBox.toJson() mechanism version', () => {
+  it('keeps a v1 version that is newer than 1.0.0', () => {
+    const config = loadEveryOptionConfig();
+    config.mechanism.version = '1.4.0';
+    const exported = MusicBox.fromJson(config).toJson();
+    assert.equal(exported.mechanism.version, '1.4.0');
+  });
+});
+
 describe('MusicBox lambda reaction export (JS-only)', () => {
   it('round trips a LAMBDA_RATE_CONSTANT reaction through toJson()', async () => {
     const box1 = MusicBox.fromJson(loadEveryOptionConfigWithLambda());
