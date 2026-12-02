@@ -4,6 +4,9 @@ Changelog
 Version 3.5.0
 -------------
 
+- MusicBox now requires MUSICA 0.19.0 in Python and JavaScript.
+- **Breaking change:** the Python package now requires Python 3.11 or newer, because MUSICA
+  0.18.0 and newer require it.
 - The JavaScript implementation uses a newer MUSICA, which supports the
   ``TERNARY_CHEMICAL_ACTIVATION_JPL19`` reaction type and configuration version ``1.4``.
   (`#550 <https://github.com/NCAR/music-box/pull/550>`_)
