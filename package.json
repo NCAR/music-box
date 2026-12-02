@@ -1,6 +1,6 @@
 {
   "name": "@ncar/music-box",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "type": "module",
   "description": "JavaScript implementation of music-box atmospheric chemistry box model",
   "main": "./javascript/src/index.js",
@@ -48,7 +48,7 @@
     "test:coverage": "c8 node --test javascript/tests/unit/*.test.js javascript/tests/integration/*.test.js"
   },
   "dependencies": {
-    "@ncar/musica": "github:NCAR/musica#2a079d2ad9a5308a308314a417092e14eb1dad0c"
+    "@ncar/musica": "^0.19.0"
   },
   "devDependencies": {
     "c8": "^10.1.3",
