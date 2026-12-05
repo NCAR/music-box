@@ -14593,7 +14593,7 @@
         },
         {
             "type": "PHOTOLYSIS",
-            "name": "jo3_b",
+            "name": "jno2",
             "scaling factor": 1.0,
             "reactants": [
                 {
