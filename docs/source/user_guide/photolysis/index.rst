@@ -82,13 +82,13 @@ The WRF-Chem model produces two variables that represent photolysis, as shown he
 
 By default, these two reactions are mapped to MusicBox-specific names in speciesMap.py::
 
-            "PHOTR2": "jo3_a",  # WRF-Chem: O3->O1D Photoloysis rate (min-1)             "PHOTR3": "jno2"    # WRF-Chem: O3->O3P Photoloysis rate (min-1)
+            "PHOTR2": "jo3_a",  # WRF-Chem: O3->O1D Photoloysis rate (min-1)             "PHOTR3": "jo3_b"    # WRF-Chem: O3->O3P Photoloysis rate (min-1)
 
-In this example, modelToMusicBox will produce CSV output files with jo3_a and jno2 in the column titles. You can change that mapping. Note that whatever name you choose should match a reaction in your my_config.json file. Here is the Carbon Bond 5 example::
+In this example, modelToMusicBox will produce CSV output files with jo3_a and j03_b in the column titles. You can change that mapping. Note that whatever name you choose should match a reaction in your my_config.json file. Here is the Carbon Bond 5 example::
 
             {
                 "type": "PHOTOLYSIS",
-                "name": "jno2",
+                "name": "jo3_b",
                 "scaling factor": 1.0,
                 "reactants": [
                     {
