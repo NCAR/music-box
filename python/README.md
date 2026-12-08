@@ -265,7 +265,9 @@ Basic usage — point it at a GECKO directory and an output path:
 geckoAToMusicBox -i path/to/Hexane_2gen_GECKO -o my_config.json
 ```
 
-To fill in photolysis rates, pass a GECKO `.phot` table and a solar zenith angle (in degrees). The tool linearly interpolates every photolysis channel in the table to that angle and bakes the rates into the configuration:
+To fill in photolysis rates, pass a GECKO `.phot` table and a solar zenith angle (in degrees).
+This repository contains a sample photolysis file at `sample_photolysis/O3_300DU.phot`.
+The tool linearly interpolates every photolysis channel in the table to that angle and bakes the rates into the configuration:
 
 ```bash
 geckoAToMusicBox -i path/to/Hexane_2gen_GECKO -o my_config.json \
