@@ -406,7 +406,7 @@ def convertWaccm(varDict):
             # soa species only
             varDict[key] = (vTuple[0], "mol m-3",
                             [vTuple[valueIndex][0] * soa_density / soa_molecular_weight])
-        if (units == "ppmv"):
+        if (units == "ppmv" or units == "ppm"):     # WRF-Chem MPAN is missing the v
             varDict[key] = (vTuple[0], "mol m-3",
                             [(vTuple[valueIndex][0] * 1e-6 * pressure) / (rConstant * temperature)])
 
